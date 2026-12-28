@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif">
+<defs>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.06"/></filter>
+</defs>
+<rect width="1440" height="960" fill="#F8FAFC"/>
+<!-- Top bar -->
+<rect width="1440" height="64" fill="#FFFFFF"/>
+<line x1="0" y1="64" x2="1440" y2="64" stroke="#E2E8F0"/>
+<rect x="20" y="14" width="36" height="36" rx="10" fill="#4F46E5"/>
+<path d="M30 41V23h4.2l8.2 10.1V23H47v18h-4.2l-8.3-10.2V41H30z" fill="#FFFFFF"/>
+<text x="68" y="29" font-size="17" font-weight="700" fill="#0F172A">NexusGate</text>
+<text x="68" y="46" font-size="11" fill="#64748B">开发者文档中心</text>
+<!-- Search -->
+<rect x="440" y="14" width="480" height="36" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<circle cx="462" cy="31" r="6" fill="none" stroke="#64748B" stroke-width="1.6"/>
+<line x1="466" y1="35" x2="470" y2="39" stroke="#64748B" stroke-width="1.6"/>
+<text x="478" y="37" font-size="13" fill="#64748B">搜索文档、API 参数、错误码…</text>
+<rect x="866" y="22" width="42" height="20" rx="4" fill="#EEF2FF" stroke="#C7D2FE"/>
+<text x="887" y="36" font-size="11" fill="#4F46E5" text-anchor="middle" font-weight="600">Ctrl K</text>
+<!-- Version select -->
+<rect x="940" y="14" width="116" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+<circle cx="956" cy="32" r="4" fill="#10B981"/>
+<text x="968" y="37" font-size="13" font-weight="600" fill="#0F172A">v2.4</text>
+<text x="1036" y="36" font-size="11" fill="#64748B">▾</text>
+<text x="1084" y="38" font-size="13" font-weight="500" fill="#475569">更新日志</text>
+<rect x="1176" y="14" width="36" height="36" rx="8" fill="#F1F5F9"/>
+<path d="M1194 25a8 8 0 1 0 8 8a6.5 6.5 0 1 1-8-8z" fill="#334155"/>
+<rect x="1232" y="14" width="184" height="36" rx="8" fill="#4F46E5"/>
+<text x="1324" y="37" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">打开 API 模拟器</text>
+
+<rect x="0" y="64" width="280" height="896" fill="#FFFFFF"/><line x1="280" y1="64" x2="280" y2="960" stroke="#E2E8F0"/>
+<text x="38" y="94" font-size="11" font-weight="700" fill="#94A3B8" letter-spacing="1">文档导航 · 21 篇</text>
+<text x="24" y="118" font-size="12" font-weight="700" fill="#64748B">开始使用</text>
+<text x="256" y="118" font-size="11" fill="#94A3B8" text-anchor="end">⌃</text>
+<text x="26" y="146" font-size="13" font-weight="400" fill="#334155">产品简介与核心架构</text>
+<rect x="12" y="159" width="256" height="32" rx="7" fill="#EEF2FF"/>
+<rect x="12" y="164" width="3" height="22" rx="1.5" fill="#4F46E5"/>
+<text x="26" y="180" font-size="13" font-weight="700" fill="#4F46E5">5 分钟快速上手</text>
+<text x="26" y="214" font-size="13" font-weight="400" fill="#334155">认证与 API 密钥</text>
+<text x="24" y="258" font-size="12" font-weight="700" fill="#64748B">核心概念</text>
+<text x="256" y="258" font-size="11" fill="#94A3B8" text-anchor="end">⌃</text>
+<text x="26" y="286" font-size="13" font-weight="400" fill="#334155">智能路由与负载均衡</text>
+<text x="26" y="320" font-size="13" font-weight="400" fill="#334155">限流与配额策略</text>
+<text x="26" y="354" font-size="13" font-weight="400" fill="#334155">语义缓存与边缘缓存</text>
+<text x="26" y="388" font-size="13" font-weight="400" fill="#334155">可观测性与链路追踪</text>
+<text x="24" y="432" font-size="12" font-weight="700" fill="#64748B">API 参考</text>
+<text x="256" y="432" font-size="11" fill="#94A3B8" text-anchor="end">⌃</text>
+<text x="26" y="460" font-size="10" font-weight="700" fill="#4F46E5" font-family="Consolas, Courier New, monospace">POST</text>
+<text x="76" y="460" font-size="13" font-weight="400" fill="#334155">创建对话补全</text>
+<text x="26" y="494" font-size="10" font-weight="700" fill="#4F46E5" font-family="Consolas, Courier New, monospace">POST</text>
+<text x="76" y="494" font-size="13" font-weight="400" fill="#334155">生成向量嵌入</text>
+<text x="26" y="528" font-size="10" font-weight="700" fill="#4F46E5" font-family="Consolas, Courier New, monospace">POST</text>
+<text x="76" y="528" font-size="13" font-weight="400" fill="#334155">创建 API 密钥</text>
+<text x="26" y="562" font-size="10" font-weight="700" fill="#059669" font-family="Consolas, Courier New, monospace">GET</text>
+<text x="76" y="562" font-size="13" font-weight="400" fill="#334155">列出 API 密钥</text>
+<text x="26" y="596" font-size="10" font-weight="700" fill="#DC2626" font-family="Consolas, Courier New, monospace">DELETE</text>
+<text x="76" y="596" font-size="13" font-weight="400" fill="#334155">吊销 API 密钥</text>
+<text x="26" y="630" font-size="10" font-weight="700" fill="#4F46E5" font-family="Consolas, Courier New, monospace">POST</text>
+<text x="76" y="630" font-size="13" font-weight="400" fill="#334155">创建限流策略</text>
+<text x="26" y="664" font-size="10" font-weight="700" fill="#059669" font-family="Consolas, Courier New, monospace">GET</text>
+<text x="76" y="664" font-size="13" font-weight="400" fill="#334155">实时会话配额查询</text>
+<text x="24" y="708" font-size="12" font-weight="700" fill="#64748B">SDK 与工具</text>
+<text x="256" y="708" font-size="11" fill="#94A3B8" text-anchor="end">⌃</text>
+<text x="26" y="736" font-size="13" font-weight="400" fill="#334155">Python SDK 指南</text>
+<text x="26" y="770" font-size="13" font-weight="400" fill="#334155">Node.js / TypeScript SDK</text>
+<text x="26" y="804" font-size="13" font-weight="400" fill="#334155">NexusGate CLI 与 Terraform</text>
+<text x="26" y="838" font-size="13" font-weight="400" fill="#334155">Webhook 签名与事件重试</text>
+<text x="316" y="104" font-size="12" fill="#64748B">文档  /  开始使用  /  <tspan fill="#4F46E5" font-weight="600">5 分钟快速上手</tspan></text>
+<text x="316" y="150" font-size="32" font-weight="700" fill="#0F172A">5 分钟快速上手</text>
+<text x="316" y="182" font-size="14" fill="#475569">从创建密钥到发起第一次流式对话请求，包含 curl、Python 与 Node.js 示例。</text>
+<rect x="316" y="198" width="104" height="24" rx="12" fill="#ECFDF5"/><text x="368" y="214" font-size="11" font-weight="600" fill="#059669" text-anchor="middle">更新于 2026-12-18</text>
+<rect x="430" y="198" width="96" height="24" rx="12" fill="#EEF2FF"/><text x="478" y="214" font-size="11" font-weight="600" fill="#4F46E5" text-anchor="middle">约 4 分钟阅读</text>
+<text x="316" y="256" font-size="15" fill="#334155">本教程将引导你在 5 分钟内完成首次调用。开始前请确认已在控制台创建具有 <tspan font-family="Consolas, Courier New, monospace" font-size="13" fill="#4F46E5">chat:write</tspan> 权限范围的 API 密钥。</text>
+<text x="316" y="306" font-size="22" font-weight="700" fill="#0F172A">1. 导出环境变量</text>
+<text x="316" y="334" font-size="14" fill="#475569">将密钥写入环境变量，避免硬编码到应用代码中。下方密钥为合成演示值。</text>
+<rect x="316" y="352" width="856" height="112" rx="10" fill="#0F172A"/>
+<rect x="316" y="352" width="856" height="34" rx="10" fill="#1E293B"/>
+<rect x="316" y="374" width="856" height="12" fill="#1E293B"/>
+<text x="332" y="374" font-size="12" fill="#94A3B8" font-family="Consolas, Courier New, monospace">terminal.sh · bash</text>
+<rect x="1072" y="360" width="84" height="20" rx="5" fill="#334155"/>
+<text x="1114" y="374" font-size="11" fill="#E2E8F0" text-anchor="middle">⧉ 复制代码</text>
+<text x="334" y="410" font-size="13" fill="#C4B5FD" font-family="Consolas, Courier New, monospace">export <tspan fill="#7DD3FC">NEXUS_API_KEY</tspan>=<tspan fill="#86EFAC">"ng_test_4f8c9a2b7e1d3c6f5a0b"</tspan></text>
+<text x="334" y="436" font-size="13" fill="#64748B" font-family="Consolas, Courier New, monospace"># 合成演示密钥，生产环境请从密钥管理服务读取</text>
+<text x="316" y="506" font-size="22" font-weight="700" fill="#0F172A">2. 发送对话请求</text>
+<text x="316" y="534" font-size="14" fill="#475569">网关兼容 OpenAI Chat Completions 协议，可直接替换 Base URL 接入。</text>
+<rect x="316" y="552" width="856" height="252" rx="10" fill="#0F172A" filter="url(#shadow)"/>
+<rect x="328" y="560" width="82" height="30" rx="6" fill="#334155"/>
+<text x="369.0" y="580" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">cURL</text>
+<text x="459.0" y="580" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="middle">Python</text>
+<text x="564.0" y="580" font-size="12" font-weight="400" fill="#94A3B8" text-anchor="middle">JavaScript</text>
+<rect x="1084" y="564" width="72" height="24" rx="5" fill="#334155"/>
+<text x="1120" y="580" font-size="11" fill="#E2E8F0" text-anchor="middle">复制</text>
+<text x="336" y="616" font-size="13" fill="#E2E8F0" font-family="Consolas, Courier New, monospace">curl -X POST &quot;https://api.nexusgate.example.com/v1/chat/completions&quot; \</text>
+<text x="336" y="636" font-size="13" fill="#93C5FD" font-family="Consolas, Courier New, monospace">  -H &quot;Authorization: Bearer $NEXUS_API_KEY&quot; \</text>
+<text x="336" y="656" font-size="13" fill="#93C5FD" font-family="Consolas, Courier New, monospace">  -H &quot;Content-Type: application/json&quot; \</text>
+<text x="336" y="676" font-size="13" fill="#E2E8F0" font-family="Consolas, Courier New, monospace">  -d &#x27;{</text>
+<text x="336" y="696" font-size="13" fill="#86EFAC" font-family="Consolas, Courier New, monospace">    &quot;model&quot;: &quot;nexus-pro-2.5&quot;,</text>
+<text x="336" y="716" font-size="13" fill="#FDE68A" font-family="Consolas, Courier New, monospace">    &quot;messages&quot;: [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;用一句话解释 API 网关限流&quot;}],</text>
+<text x="336" y="736" font-size="13" fill="#FDE68A" font-family="Consolas, Courier New, monospace">    &quot;temperature&quot;: 0.7,</text>
+<text x="336" y="756" font-size="13" fill="#FDE68A" font-family="Consolas, Courier New, monospace">    &quot;max_output_tokens&quot;: 256</text>
+<text x="336" y="776" font-size="13" fill="#E2E8F0" font-family="Consolas, Courier New, monospace">  }&#x27;</text>
+<rect x="316" y="830" width="856" height="78" rx="10" fill="#EEF2FF" stroke="#C7D2FE"/>
+<rect x="316" y="830" width="4" height="78" rx="2" fill="#4F46E5"/>
+<text x="336" y="856" font-size="14" font-weight="700" fill="#3730A3">提示 · 立即体验</text>
+<text x="336" y="882" font-size="13" fill="#4338CA">打开左侧「API 参考 → 创建对话补全」，在右侧交互式请求模拟器中修改参数，实时查看 curl 与 JSON 预览。</text>
+<rect x="1200" y="64" width="240" height="896" fill="#F8FAFC"/><line x1="1200" y1="64" x2="1200" y2="960" stroke="#E2E8F0"/>
+<text x="1224" y="104" font-size="12" font-weight="700" fill="#64748B">本页目录</text>
+<text x="1232" y="138" font-size="12.5" font-weight="400" fill="#475569">1. 导出环境变量</text>
+<rect x="1218" y="155" width="3" height="18" rx="1.5" fill="#4F46E5"/>
+<text x="1232" y="172" font-size="12.5" font-weight="700" fill="#4F46E5">2. 发送对话请求</text>
+<text x="1232" y="206" font-size="12.5" font-weight="400" fill="#475569">3. 理解响应头</text>
+<rect x="1220" y="254" width="196" height="164" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="1236" y="280" font-size="12" font-weight="700" fill="#0F172A">版本差异提示</text>
+<text x="1236" y="306" font-size="12" fill="#475569">当前查看 v2.4</text>
+<text x="1236" y="328" font-size="12" fill="#475569">相比 v2.3 新增 2 个接口</text>
+<text x="1236" y="350" font-size="12" fill="#475569">参数更名：max_tokens</text>
+<rect x="1236" y="370" width="164" height="30" rx="6" fill="#EEF2FF"/>
+<text x="1318" y="390" font-size="11.5" font-weight="600" fill="#4F46E5" text-anchor="middle">切换到 v2.3 对比</text>
+</svg>

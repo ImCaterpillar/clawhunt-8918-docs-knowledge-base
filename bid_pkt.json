@@ -1,0 +1,108 @@
+{
+  "delivery_plan": {
+    "files": [
+      "LICENSE",
+      "README.md",
+      "SOURCES.md",
+      "assets/README.md",
+      "assets/brand/favicon.svg",
+      "assets/brand/logo.svg",
+      "assets/design-tokens.json",
+      "assets/diagrams/architecture.svg",
+      "assets/docs/changelog.json",
+      "assets/docs/v2.3/docs.json",
+      "assets/docs/v2.4/docs.json",
+      "assets/reference/design-tokens-board.svg",
+      "assets/reference/reference-api-simulator.svg",
+      "assets/reference/reference-dark-mobile-changelog.svg",
+      "assets/reference/reference-desktop-light.svg",
+      "assets/视觉规范.md",
+      "build.py",
+      "docs/SOURCES.md",
+      "docs/source_license.md",
+      "environment/README.md",
+      "evidence/clean_verify.log",
+      "evidence/dark-mode-api.png",
+      "evidence/desktop-light-quickstart.png",
+      "evidence/mobile-drawer.png",
+      "evidence/screenshots/dark-mode-api.png",
+      "evidence/screenshots/desktop-light-quickstart.png",
+      "evidence/screenshots/desktop-light-simulator.png",
+      "evidence/screenshots/mobile-drawer.png",
+      "evidence/screenshots/search-cache-ttl-highlight.png",
+      "inputs/brand/favicon.svg",
+      "inputs/brand/logo.svg",
+      "inputs/design-tokens.json",
+      "inputs/diagrams/architecture.svg",
+      "inputs/docs/changelog.json",
+      "inputs/docs/v2.3/docs.json",
+      "inputs/docs/v2.4/docs.json",
+      "inputs/reference/design-tokens-board.svg",
+      "inputs/reference/reference-api-simulator.svg",
+      "inputs/reference/reference-dark-mobile-changelog.svg",
+      "inputs/reference/reference-desktop-light.svg",
+      "inputs/视觉规范.md",
+      "reference/README.md",
+      "reference/app.js",
+      "reference/assets/diagrams/architecture.svg",
+      "reference/assets/favicon.svg",
+      "reference/assets/logo.svg",
+      "reference/data/bundle.js",
+      "reference/index.html",
+      "reference/styles.css",
+      "request/acceptance_criteria.md",
+      "request/bid_response.md",
+      "request/brief.md",
+      "request/original_order.json",
+      "request/original_requirement.md",
+      "request/revisions.md",
+      "request/traceability.md",
+      "requirements/bid_response.md",
+      "requirements/brief.md",
+      "requirements/original_requirement.md",
+      "requirements/revisions.md",
+      "requirements/traceability.md",
+      "rubric/playtest_plan.md",
+      "rubric/rubric.json",
+      "rubric/rubric.md",
+      "verifier/capture_screenshots.py",
+      "verifier/run_mutations.py",
+      "verifier/selftest_results.json",
+      "verifier/verifier_report.json",
+      "verifier/verify.py",
+      "verifier/verify_data.py"
+    ],
+    "verify_commands": [
+      "python build.py --out reference",
+      "python verifier/verify_data.py",
+      "python verifier/verify.py --evidence-dir evidence/screenshots",
+      "python verifier/capture_screenshots.py",
+      "python verifier/run_mutations.py"
+    ],
+    "engine": "html-css-js-python-playwright",
+    "version": "1.0.0",
+    "timeline_basis": "Clean offline build + real unit/data/browser/mutation runs recorded in evidence/clean_verify.log with Playwright screenshots in evidence/screenshots/"
+  },
+  "plan_criteria": [
+    {
+      "criterion": "四部分 request/ assets/ reference/ rubric/ 齐全（兼容保留 inputs/ 与 requirements/ 供构建脚本使用），附 MIT LICENSE 与 docs/source_license.md",
+      "evidence": "README.md, LICENSE, docs/source_license.md, rubric/rubric.json"
+    },
+    {
+      "criterion": "build.py 零依赖构建成功；verify_data.py 6/6 数据核验通过（v2.4 21篇/7接口 vs v2.3 19篇/5接口真实差异、12参数schema与7张合法SVG）",
+      "evidence": "evidence/clean_verify.log"
+    },
+    {
+      "criterion": "verify.py 19/19 浏览器与静态验收通过（三栏尺寸、深/浅色持久化、全文搜索<mark>与Esc恢复、版本切换与回退、本地API模拟器实时预览/校验/HTTP200零外呼、移动抽屉、XSS安全）",
+      "evidence": "evidence/clean_verify.log + verifier/verifier_report.json + evidence/screenshots/*.png"
+    },
+    {
+      "criterion": "run_mutations.py 空目录负例 + M1~M5 五个缺陷变异全部被判为非零退出（测试灵敏度验证）",
+      "evidence": "evidence/clean_verify.log + verifier/selftest_results.json"
+    },
+    {
+      "criterion": "rubric/rubric.json 提供 25 条视觉/功能/定量布尔判据",
+      "evidence": "rubric/rubric.json, rubric/rubric.md"
+    }
+  ]
+}

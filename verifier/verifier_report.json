@@ -1,0 +1,136 @@
+{
+  "passed": 19,
+  "total": 19,
+  "failed": 0,
+  "pass_rate": 1.0,
+  "by_category": {
+    "static": [
+      4,
+      4
+    ],
+    "visual": [
+      5,
+      5
+    ],
+    "functional": [
+      10,
+      10
+    ]
+  },
+  "results": [
+    {
+      "id": "S-01",
+      "category": "static",
+      "pass": true,
+      "detail": "target=D:\\clawhunt-work\\push_2696\\work\\8918\\pkg\\reference, missing=[]"
+    },
+    {
+      "id": "S-02",
+      "category": "static",
+      "pass": true,
+      "detail": "external_tags=0, css_import=0, external_fetch=0"
+    },
+    {
+      "id": "S-03",
+      "category": "static",
+      "pass": true,
+      "detail": "bundle_valid=True, real_version_diff=True"
+    },
+    {
+      "id": "S-04",
+      "category": "static",
+      "pass": true,
+      "detail": "logo/favicon/architecture.svg bundled locally"
+    },
+    {
+      "id": "V-01",
+      "category": "visual",
+      "pass": true,
+      "detail": "measured={'topH': 64, 'sbW': 280, 'tocW': 240}"
+    },
+    {
+      "id": "V-02",
+      "category": "visual",
+      "pass": true,
+      "detail": "active='5 分钟快速上手', badges_sample=['POST', 'POST', 'POST', 'GET', 'DELETE']"
+    },
+    {
+      "id": "F-01",
+      "category": "functional",
+      "pass": true,
+      "detail": "group_collapse=True, hash=/doc/rate-limiting"
+    },
+    {
+      "id": "F-02",
+      "category": "functional",
+      "pass": true,
+      "detail": "tabs=3, btn_after_copy='已复制', clipboard_match=True"
+    },
+    {
+      "id": "V-03",
+      "category": "visual",
+      "pass": true,
+      "detail": "syntax_token_spans=13"
+    },
+    {
+      "id": "F-03",
+      "category": "functional",
+      "pass": true,
+      "detail": "case_insensitive_results=2, snippet_marks=2, body_marks=2, restored_after_clear=True"
+    },
+    {
+      "id": "SEC-02",
+      "category": "functional",
+      "pass": true,
+      "detail": "page_errors=0"
+    },
+    {
+      "id": "F-04",
+      "category": "functional",
+      "pass": true,
+      "detail": "v24_has_output_tokens=True, v23_has_max_tokens=True, persistence=2.3, fallback=True"
+    },
+    {
+      "id": "F-05",
+      "category": "functional",
+      "pass": true,
+      "detail": "curl_updated=True, range_err=True, reset_ok=True, json_err=True, mock_200=True, ext_requests=0"
+    },
+    {
+      "id": "F-06",
+      "category": "functional",
+      "pass": true,
+      "detail": "path_query_ok=True"
+    },
+    {
+      "id": "F-07",
+      "category": "functional",
+      "pass": true,
+      "detail": "releases=5, breaking=2, fix_filter_releases=2, items_types=['修复', '修复', '修复']"
+    },
+    {
+      "id": "V-04",
+      "category": "visual",
+      "pass": true,
+      "detail": "bg_light=rgb(248, 250, 252), bg_dark=rgb(11, 17, 32), persisted=dark"
+    },
+    {
+      "id": "F-08",
+      "category": "functional",
+      "pass": true,
+      "detail": "menu_visible=True, drawer_open=True, close_on_nav=True, esc_close=True, overflow_ok=True"
+    },
+    {
+      "id": "V-05",
+      "category": "visual",
+      "pass": true,
+      "detail": "toc_hidden_below_1280=True"
+    },
+    {
+      "id": "SEC-01",
+      "category": "functional",
+      "pass": true,
+      "detail": "external_requests=0, page_errors=[]"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "project": "NexusGate Developer Hub",
+  "description": "Synthetic design tokens shared by SVG mockups, reference implementation and verifier.",
+  "layout": {
+    "headerHeight": 64,
+    "sidebarWidth": 280,
+    "tocWidth": 240,
+    "tocBreakpoint": 1280,
+    "drawerBreakpoint": 1024,
+    "contentMaxWidth": 840,
+    "baseRadius": 8,
+    "cardRadius": 12
+  },
+  "typography": {
+    "sans": "Inter, \"PingFang SC\", \"Microsoft YaHei\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "mono": "\"JetBrains Mono\", Consolas, \"SFMono-Regular\", \"Courier New\", monospace",
+    "bodySize": 15,
+    "bodyLineHeight": 1.75,
+    "h1Size": 34,
+    "h2Size": 23,
+    "h3Size": 18,
+    "codeSize": 13
+  },
+  "light": {
+    "bg": "#F8FAFC",
+    "surface": "#FFFFFF",
+    "surface2": "#F1F5F9",
+    "border": "#E2E8F0",
+    "text": "#0F172A",
+    "textMuted": "#475569",
+    "primary": "#4F46E5",
+    "primarySoft": "#EEF2FF",
+    "primaryContrast": "#FFFFFF",
+    "accent": "#0891B2",
+    "success": "#059669",
+    "warning": "#B45309",
+    "danger": "#DC2626",
+    "codeBg": "#0F172A",
+    "codeText": "#E2E8F0",
+    "markBg": "#FEF08A",
+    "markText": "#422006"
+  },
+  "dark": {
+    "bg": "#0B1120",
+    "surface": "#0F172A",
+    "surface2": "#1E293B",
+    "border": "#273449",
+    "text": "#F1F5F9",
+    "textMuted": "#94A3B8",
+    "primary": "#818CF8",
+    "primarySoft": "#1E1B4B",
+    "primaryContrast": "#0B1120",
+    "accent": "#22D3EE",
+    "success": "#34D399",
+    "warning": "#FBBF24",
+    "danger": "#F87171",
+    "codeBg": "#060B18",
+    "codeText": "#E2E8F0",
+    "markBg": "#854D0E",
+    "markText": "#FEF9C3"
+  },
+  "methodColors": {
+    "GET": "#059669",
+    "POST": "#4F46E5",
+    "DELETE": "#DC2626",
+    "PUT": "#D97706",
+    "PATCH": "#0891B2"
+  }
+}

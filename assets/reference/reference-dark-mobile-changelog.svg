@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif">
+<rect width="1440" height="960" fill="#0B1120"/>
+<!-- Dark desktop panel 1080px -->
+<rect x="0" y="0" width="1080" height="960" fill="#0B1120"/>
+<rect width="1080" height="64" fill="#0F172A"/><line x1="0" y1="64" x2="1080" y2="64" stroke="#273449"/>
+<rect x="20" y="14" width="36" height="36" rx="10" fill="#6366F1"/>
+<path d="M30 41V23h4.2l8.2 10.1V23H47v18h-4.2l-8.3-10.2V41H30z" fill="#FFFFFF"/>
+<text x="68" y="38" font-size="17" font-weight="700" fill="#F1F5F9">NexusGate <tspan font-size="12" fill="#818CF8">深色模式</tspan></text>
+<rect x="330" y="14" width="360" height="36" rx="8" fill="#1E293B" stroke="#334155"/>
+<text x="350" y="37" font-size="12.5" fill="#94A3B8">搜索文档…  <tspan fill="#64748B">Ctrl K</tspan></text>
+<rect x="706" y="14" width="108" height="36" rx="8" fill="#1E293B" stroke="#334155"/>
+<circle cx="722" cy="32" r="4" fill="#34D399"/><text x="734" y="37" font-size="12.5" font-weight="600" fill="#F1F5F9">v2.4</text>
+<rect x="828" y="14" width="36" height="36" rx="8" fill="#1E293B"/><circle cx="846" cy="32" r="8" fill="#FBBF24"/>
+<rect x="0" y="64" width="260" height="896" fill="#0F172A"/><line x1="260" y1="64" x2="260" y2="960" stroke="#273449"/>
+<text x="24" y="98" font-size="12" font-weight="700" fill="#94A3B8">发布与变更</text>
+<rect x="12" y="112" width="236" height="34" rx="7" fill="#1E1B4B"/><rect x="12" y="118" width="3" height="22" fill="#818CF8"/>
+<text x="28" y="134" font-size="13" font-weight="700" fill="#A5B4FC">更新日志</text>
+<text x="24" y="180" font-size="12" font-weight="700" fill="#94A3B8">API 参考</text>
+<text x="26" y="210" font-size="13" fill="#94A3B8">创建对话补全</text>
+<text x="26" y="244" font-size="13" fill="#94A3B8">创建限流策略</text>
+<!-- Changelog content -->
+<text x="290" y="116" font-size="28" font-weight="700" fill="#F1F5F9">更新日志</text>
+<text x="290" y="146" font-size="14" fill="#94A3B8">按版本类型筛选新功能、行为变更、废弃与问题修复。</text>
+<rect x="290" y="168" width="120" height="30" rx="15" fill="#818CF8"/><text x="350" y="188" font-size="12" font-weight="600" fill="#0B1120" text-anchor="middle">全部 (17)</text>
+<rect x="420" y="168" width="96" height="30" rx="15" fill="#1E293B"/><text x="468" y="188" font-size="12" fill="#CBD5E1" text-anchor="middle">新增 (9)</text>
+<rect x="526" y="168" width="96" height="30" rx="15" fill="#1E293B"/><text x="574" y="188" font-size="12" fill="#CBD5E1" text-anchor="middle">变更 (4)</text>
+<rect x="632" y="168" width="96" height="30" rx="15" fill="#1E293B"/><text x="680" y="188" font-size="12" fill="#CBD5E1" text-anchor="middle">修复 (3)</text>
+<rect x="738" y="168" width="96" height="30" rx="15" fill="#1E293B"/><text x="786" y="188" font-size="12" fill="#CBD5E1" text-anchor="middle">废弃 (1)</text>
+
+<line x1="304" y1="230" x2="304" y2="880" stroke="#273449" stroke-width="2"/>
+<circle cx="304" cy="246" r="6" fill="#818CF8" stroke="#0B1120" stroke-width="3"/>
+<rect x="326" y="222" width="70" height="28" rx="6" fill="#312E81"/><text x="361" y="241" font-size="12" font-weight="700" fill="#C7D2FE" text-anchor="middle" font-family="Consolas, Courier New, monospace">v2.4.0</text>
+<text x="408" y="242" font-size="13" fill="#94A3B8">2026-12-18</text>
+<rect x="510" y="223" width="84" height="26" rx="13" fill="#451A03"/><text x="552" y="241" font-size="11.5" font-weight="600" fill="#FBBF24" text-anchor="middle">含破坏性变更</text>
+<text x="326" y="282" font-size="18" font-weight="700" fill="#F1F5F9">语义缓存与细粒度限流策略正式发布</text>
+<g font-size="13.5">
+<rect x="326" y="300" width="52" height="22" rx="5" fill="#064E3B"/><text x="352" y="316" font-size="11" font-weight="600" fill="#34D399" text-anchor="middle">新增</text>
+<text x="390" y="316" fill="#CBD5E1">POST /v2/rate-limit-policies 支持令牌桶与滑动窗口。</text>
+<rect x="326" y="336" width="52" height="22" rx="5" fill="#1E1B4B"/><text x="352" y="352" font-size="11" font-weight="600" fill="#A5B4FC" text-anchor="middle">变更</text>
+<text x="390" y="352" fill="#CBD5E1">max_tokens 更名为 max_output_tokens（破坏性变更）。</text>
+<rect x="326" y="372" width="52" height="22" rx="5" fill="#0C4A6E"/><text x="352" y="388" font-size="11" font-weight="600" fill="#38BDF8" text-anchor="middle">修复</text>
+<text x="390" y="388" fill="#CBD5E1">修复 SSE 流式响应偶发重复 finish_reason 分片问题。</text>
+</g>
+<circle cx="304" cy="460" r="6" fill="#34D399" stroke="#0B1120" stroke-width="3"/>
+<rect x="326" y="442" width="70" height="28" rx="6" fill="#1E293B"/><text x="361" y="461" font-size="12" font-weight="700" fill="#CBD5E1" text-anchor="middle" font-family="Consolas, Courier New, monospace">v2.3.0</text>
+<text x="408" y="462" font-size="13" fill="#94A3B8">2026-10-09</text>
+<text x="326" y="500" font-size="18" font-weight="700" fill="#F1F5F9">LTS 基线：密钥轮换与 OpenTelemetry 追踪</text>
+
+<!-- Mobile frame -->
+<rect x="1110" y="36" width="300" height="880" rx="36" fill="#1E293B"/>
+<rect x="1120" y="46" width="280" height="860" rx="28" fill="#F8FAFC"/>
+<rect x="1230" y="56" width="60" height="16" rx="8" fill="#0F172A"/>
+<rect x="1120" y="84" width="280" height="56" fill="#FFFFFF"/><line x1="1120" y1="140" x2="1400" y2="140" stroke="#E2E8F0"/>
+<rect x="1134" y="96" width="32" height="32" rx="7" fill="#F1F5F9"/><text x="1150" y="118" font-size="16" fill="#334155" text-anchor="middle">☰</text>
+<text x="1176" y="117" font-size="14" font-weight="700" fill="#0F172A">NexusGate</text>
+<rect x="1302" y="96" width="40" height="32" rx="7" fill="#EEF2FF"/><text x="1322" y="117" font-size="11" font-weight="700" fill="#4F46E5" text-anchor="middle">v2.4</text>
+<rect x="1350" y="96" width="36" height="32" rx="7" fill="#F1F5F9"/><text x="1368" y="118" font-size="13" fill="#334155" text-anchor="middle">🔍</text>
+<!-- drawer overlay -->
+<rect x="1120" y="140" width="280" height="766" rx="0" fill="#0F172A" opacity="0.32"/>
+<rect x="1120" y="140" width="236" height="766" fill="#FFFFFF"/>
+<rect x="1134" y="156" width="208" height="34" rx="7" fill="#F1F5F9" stroke="#CBD5E1"/>
+<text x="1146" y="178" font-size="12" fill="#475569">搜索文档…</text>
+<text x="1140" y="222" font-size="12" font-weight="700" fill="#64748B">开始使用</text>
+<rect x="1128" y="234" width="220" height="32" rx="7" fill="#EEF2FF"/>
+<text x="1140" y="255" font-size="12.5" font-weight="600" fill="#4F46E5">产品简介与核心架构</text>
+<text x="1140" y="293" font-size="12.5" fill="#334155">5 分钟快速上手</text>
+<text x="1140" y="331" font-size="12.5" fill="#334155">认证与 API 密钥</text>
+<text x="1140" y="380" font-size="12" font-weight="700" fill="#64748B">API 参考</text>
+<text x="1140" y="412" font-size="12.5" fill="#334155">POST  创建对话补全</text>
+<text x="1140" y="450" font-size="12.5" fill="#334155">POST  创建限流策略</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif">
+<rect width="1200" height="680" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="36" y="46" font-size="20" font-weight="700" fill="#0F172A">NexusGate 设计令牌与栅格规范（Design Tokens &amp; Layout Grid）</text>
+<text x="36" y="74" font-size="13" fill="#64748B">三栏桌面栅格：顶栏 64px ｜ 左侧树 280px ｜ 正文最大 840px ｜ 右侧 TOC 240px（≥1280px 显示）｜ ≤1024px 侧边栏变抽屉</text>
+
+<rect x="36" y="104" width="264" height="96" rx="10" fill="#4F46E5" stroke="#CBD5E1"/>
+<text x="52" y="142" font-size="13" font-weight="700" fill="#FFFFFF">Primary / 品牌主色</text>
+<text x="52" y="172" font-size="15" font-weight="700" fill="#FFFFFF" font-family="Consolas, Courier New, monospace">#4F46E5</text>
+<rect x="322" y="104" width="264" height="96" rx="10" fill="#0891B2" stroke="#CBD5E1"/>
+<text x="338" y="142" font-size="13" font-weight="700" fill="#FFFFFF">Accent / 强调青</text>
+<text x="338" y="172" font-size="15" font-weight="700" fill="#FFFFFF" font-family="Consolas, Courier New, monospace">#0891B2</text>
+<rect x="608" y="104" width="264" height="96" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="624" y="142" font-size="13" font-weight="700" fill="#0F172A">Surface / 卡片白</text>
+<text x="624" y="172" font-size="15" font-weight="700" fill="#0F172A" font-family="Consolas, Courier New, monospace">#FFFFFF</text>
+<rect x="894" y="104" width="264" height="96" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="910" y="142" font-size="13" font-weight="700" fill="#0F172A">Background / 背景</text>
+<text x="910" y="172" font-size="15" font-weight="700" fill="#0F172A" font-family="Consolas, Courier New, monospace">#F8FAFC</text>
+<rect x="36" y="216" width="264" height="96" rx="10" fill="#0F172A" stroke="#CBD5E1"/>
+<text x="52" y="254" font-size="13" font-weight="700" fill="#FFFFFF">Text / 主文字</text>
+<text x="52" y="284" font-size="15" font-weight="700" fill="#FFFFFF" font-family="Consolas, Courier New, monospace">#0F172A</text>
+<rect x="322" y="216" width="264" height="96" rx="10" fill="#0F172A" stroke="#CBD5E1"/>
+<text x="338" y="254" font-size="13" font-weight="700" fill="#E2E8F0">Code / 代码块底</text>
+<text x="338" y="284" font-size="15" font-weight="700" fill="#E2E8F0" font-family="Consolas, Courier New, monospace">#0F172A</text>
+<rect x="608" y="216" width="264" height="96" rx="10" fill="#059669" stroke="#CBD5E1"/>
+<text x="624" y="254" font-size="13" font-weight="700" fill="#FFFFFF">Success / GET 绿</text>
+<text x="624" y="284" font-size="15" font-weight="700" fill="#FFFFFF" font-family="Consolas, Courier New, monospace">#059669</text>
+<rect x="894" y="216" width="264" height="96" rx="10" fill="#DC2626" stroke="#CBD5E1"/>
+<text x="910" y="254" font-size="13" font-weight="700" fill="#FFFFFF">Danger / DELETE 红</text>
+<text x="910" y="284" font-size="15" font-weight="700" fill="#FFFFFF" font-family="Consolas, Courier New, monospace">#DC2626</text>
+<rect x="36" y="344" width="1128" height="304" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="36" y="344" width="1128" height="44" fill="#EEF2FF" stroke="#CBD5E1"/><text x="52" y="372" font-size="12" font-weight="700" fill="#4F46E5">Header 64px · Logo / 全局搜索 Ctrl+K / 版本下拉 v2.4 / 更新日志 / 主题切换</text>
+<rect x="36" y="388" width="220" height="260" fill="#F8FAFC" stroke="#CBD5E1"/><text x="52" y="420" font-size="12" font-weight="700" fill="#475569">Sidebar 280px</text><text x="52" y="444" font-size="11" fill="#64748B">分组折叠 / 方法色标 / 搜索高亮</text>
+<rect x="256" y="388" width="716" height="260" fill="#FFFFFF" stroke="#CBD5E1"/><text x="276" y="420" font-size="12" font-weight="700" fill="#0F172A">Article (max-width 840px)</text><rect x="276" y="436" width="680" height="90" rx="8" fill="#0F172A"/><text x="290" y="466" font-size="12" fill="#A5B4FC" font-family="Consolas, monospace">Code block · 语言标签 · 一键复制 (反馈“已复制”)</text><rect x="276" y="542" width="680" height="86" rx="8" fill="#F1F5F9"/><text x="290" y="574" font-size="12" fill="#334155">参数表格 / 交互式请求模拟器 / 参数校验提示</text>
+<rect x="972" y="388" width="192" height="260" fill="#F8FAFC" stroke="#CBD5E1"/><text x="986" y="420" font-size="12" font-weight="700" fill="#475569">TOC 240px</text><text x="986" y="444" font-size="11" fill="#64748B">锚点高亮 + 版本差异卡</text>
+</svg>

@@ -1,0 +1,109 @@
+{
+  "releases": [
+    {
+      "version": "2.4.0",
+      "date": "2026-12-18",
+      "title": "语义缓存与细粒度限流策略正式发布",
+      "breaking": true,
+      "highlight": true,
+      "items": [
+        {
+          "type": "新增",
+          "text": "新增 `POST /v2/rate-limit-policies` 接口，支持按 workspace、api_key、model 三个粒度配置令牌桶或滑动窗口限流。"
+        },
+        {
+          "type": "新增",
+          "text": "新增 `GET /v1/realtime/sessions` 实时会话配额查询接口。"
+        },
+        {
+          "type": "新增",
+          "text": "对话补全支持 `cache_ttl` 与 `cache_threshold` 参数，开启向量语义缓存。"
+        },
+        {
+          "type": "变更",
+          "text": "`max_tokens` 参数更名为 `max_output_tokens`，上限提升至 32768；v2.4 入口请求默认模型升级至 nexus-pro-2.5。"
+        },
+        {
+          "type": "修复",
+          "text": "修复在 SSE 流式响应中途发生上游 502 时客户端偶发收到重复 finish_reason 分片的问题。"
+        }
+      ]
+    },
+    {
+      "version": "2.3.2",
+      "date": "2026-11-26",
+      "title": "LTS 维护版本：密钥列表稳定性修复",
+      "breaking": false,
+      "highlight": false,
+      "items": [
+        {
+          "type": "修复",
+          "text": "修复 v2.3 `GET /v1/api-keys` 在分页边界同时创建密钥时出现重复记录的问题。"
+        },
+        {
+          "type": "修复",
+          "text": "降低 Webhook 投递队列在突发重试下的内存占用峰值约 38%。"
+        }
+      ]
+    },
+    {
+      "version": "2.3.0",
+      "date": "2026-10-09",
+      "title": "LTS 基线：密钥轮换与 OpenTelemetry 追踪",
+      "breaking": false,
+      "highlight": false,
+      "items": [
+        {
+          "type": "新增",
+          "text": "API 密钥支持 `expires_in_days` 过期策略与 IP CIDR 白名单。"
+        },
+        {
+          "type": "新增",
+          "text": "全链路接入 W3C `traceparent` 上下文透传，支持 OpenTelemetry Collector 导出。"
+        },
+        {
+          "type": "变更",
+          "text": "默认非流式请求超时从 45s 调整为 60s。"
+        },
+        {
+          "type": "废弃",
+          "text": "废弃请求头 `x-nexus-legacy-routing`，请改用 `x-nexus-route-policy`（将于 v3.0 移除）。"
+        }
+      ]
+    },
+    {
+      "version": "2.2.0",
+      "date": "2026-08-14",
+      "title": "嵌入向量降维与 Python 异步客户端",
+      "breaking": false,
+      "highlight": false,
+      "items": [
+        {
+          "type": "新增",
+          "text": "`POST /v1/embeddings` 支持 `dimensions` Matryoshka 向量降维（256~3072）。"
+        },
+        {
+          "type": "新增",
+          "text": "Python SDK 1.5 发布 `AsyncNexusGate` 异步客户端与流式上下文管理器。"
+        }
+      ]
+    },
+    {
+      "version": "2.1.0",
+      "date": "2026-06-20",
+      "title": "Webhook HMAC 签名与错误码体系标准化",
+      "breaking": true,
+      "highlight": false,
+      "items": [
+        {
+          "type": "新增",
+          "text": "所有 Webhook 请求附带 `X-Nexus-Signature`（HMAC-SHA256）签名头。"
+        },
+        {
+          "type": "变更",
+          "text": "错误响应统一为 `{\"error\": {\"code\", \"message\", \"request_id\"}}` 结构，旧顶层 `error_code` 字段停止返回。"
+        }
+      ]
+    }
+  ]
+}

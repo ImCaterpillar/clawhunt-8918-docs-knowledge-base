@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" role="img" aria-label="NexusGate Logo">
+  <defs>
+    <linearGradient id="ngGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#ngGrad)"/>
+  <path d="M11 28V12h4.6l8.8 10.8V12H29v16h-4.5l-8.9-10.9V28H11z" fill="#FFFFFF"/>
+  <circle cx="29" cy="11" r="2.4" fill="#A5F3FC"/>
+</svg>

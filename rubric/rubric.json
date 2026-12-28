@@ -1,0 +1,445 @@
+{
+  "pid": "8918",
+  "title": "NexusGate 开发者平台文档中心 — 知识库文档 · Visual Coding 专家题",
+  "version": "1.0",
+  "generated_at": "2026-12-29T03:01:45",
+  "grading_scale": "boolean（每条判据独立判「是」或「否」；blocker 项任一不满足则整体不通过）",
+  "categories": {
+    "visual": 6,
+    "functional": 10,
+    "quantitative": 9
+  },
+  "execution_tests": {
+    "build": "python build.py --out reference",
+    "data_verify": "python verifier/verify_data.py",
+    "e2e_verify": "python verifier/verify.py --evidence-dir evidence/screenshots",
+    "mutation_verify": "python verifier/run_mutations.py"
+  },
+  "items": [
+    {
+      "id": "V-01",
+      "category": "visual",
+      "criterion": "1440px 视口下顶栏高度 64px(±1px)、左侧导航宽 280px(±1px)、右侧 TOC 宽 240px(±1px) 且三者均可见",
+      "pass_condition": "1440px 视口下顶栏高度 64px(±1px)、左侧导航宽 280px(±1px)、右侧 TOC 宽 240px(±1px) 且三者均可见",
+      "verification_method": "运行 python verifier/verify.py，核对 V-01 为 PASS",
+      "type": "boolean",
+      "severity": "blocker",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "V-02",
+      "category": "visual",
+      "criterion": "当前导航项具有非透明高亮背景色，且页面导航中存在 GET、POST、DELETE 三种 HTTP 方法徽标",
+      "pass_condition": "当前导航项具有非透明高亮背景色，且页面导航中存在 GET、POST、DELETE 三种 HTTP 方法徽标",
+      "verification_method": "python verifier/verify.py 中 V-02 PASS",
+      "type": "boolean",
+      "severity": "high",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "V-03",
+      "category": "visual",
+      "criterion": "代码块内 .tok-kw、.tok-str、.tok-num、.tok-com 四类语法高亮 token span 总数 >= 10",
+      "pass_condition": "代码块内 .tok-kw、.tok-str、.tok-num、.tok-com 四类语法高亮 token span 总数 >= 10",
+      "verification_method": "python verifier/verify.py 中 V-03 PASS",
+      "type": "boolean",
+      "severity": "medium",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "V-04",
+      "category": "visual",
+      "criterion": "点击主题按钮切换为深色模式（背景 rgb(11,17,32)），写入 localStorage nexusgate-theme=dark 且刷新后保持",
+      "pass_condition": "点击主题按钮切换为深色模式（背景 rgb(11,17,32)），写入 localStorage nexusgate-theme=dark 且刷新后保持",
+      "verification_method": "python verifier/verify.py 中 V-04 PASS",
+      "type": "boolean",
+      "severity": "high",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "V-05",
+      "category": "visual",
+      "criterion": "视口宽度 1000px（<1280px 断点）时右侧 TOC 自动隐藏不可见",
+      "pass_condition": "视口宽度 1000px（<1280px 断点）时右侧 TOC 自动隐藏不可见",
+      "verification_method": "python verifier/verify.py 中 V-05 PASS",
+      "type": "boolean",
+      "severity": "medium",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "V-06",
+      "category": "visual",
+      "criterion": "桌面浅色、API 模拟器、深色模式与移动抽屉截图分别对应 assets/reference/ 中原创设计稿的品牌位置与配色体系",
+      "pass_condition": "桌面浅色、API 模拟器、深色模式与移动抽屉截图分别对应 assets/reference/ 中原创设计稿的品牌位置与配色体系",
+      "verification_method": "核对 evidence/screenshots/ 下截图与 assets/reference/*.svg",
+      "type": "boolean",
+      "severity": "medium",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "F-01",
+      "category": "functional",
+      "criterion": "点击分组标题可折叠/展开子列表；点击 rate-limiting 导航后 URL hash 以 #/doc/rate-limiting 结尾且正文包含「令牌桶」",
+      "pass_condition": "点击分组标题可折叠/展开子列表；点击 rate-limiting 导航后 URL hash 以 #/doc/rate-limiting 结尾且正文包含「令牌桶」",
+      "verification_method": "python verifier/verify.py 中 F-01 PASS",
+      "type": "boolean",
+      "severity": "blocker",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "F-02",
+      "category": "functional",
+      "criterion": "快速上手页含 3 个代码语言 Tab，切换 Tab 代码文本变化，点击复制后按钮变为「已复制」且剪贴板内容与代码一致",
+      "pass_condition": "快速上手页含 3 个代码语言 Tab，切换 Tab 代码文本变化，点击复制后按钮变为「已复制」且剪贴板内容与代码一致",
+      "verification_method": "python verifier/verify.py 中 F-02 PASS",
+      "type": "boolean",
+      "severity": "blocker",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "F-03",
+      "category": "functional",
+      "criterion": "搜索大写 CACHE_TTL 返回 >=2 条结果并含 <mark> 高亮；点击结果正文含 <mark>；聚焦按 Esc 清空搜索并恢复导航树且无残留 <mark>",
+      "pass_condition": "搜索大写 CACHE_TTL 返回 >=2 条结果并含 <mark> 高亮；点击结果正文含 <mark>；聚焦按 Esc 清空搜索并恢复导航树且无残留 <mark>",
+      "verification_method": "python verifier/verify.py 中 F-03 PASS",
+      "type": "boolean",
+      "severity": "blocker",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "F-04",
+      "category": "functional",
+      "criterion": "版本从 v2.4 切到 v2.3 后参数表由 max_output_tokens 变为 max_tokens、cache_ttl 控件消失、api-policies 导航消失；刷新持久化；在 api-policies 页切 v2.3 回退默认页并显示版本提示横幅",
+      "pass_condition": "版本从 v2.4 切到 v2.3 后参数表由 max_output_tokens 变为 max_tokens、cache_ttl 控件消失、api-policies 导航消失；刷新持久化；在 api-policies 页切 v2.3 回退默认页并显示版本提示横幅",
+      "verification_method": "python verifier/verify.py 中 F-04 PASS",
+      "type": "boolean",
+      "severity": "blocker",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "F-05",
+      "category": "functional",
+      "criterion": "API 模拟器修改 temperature=1.3 实时更新 cURL 与 JSON 预览；改为越界值 5 显示错误且 aria-invalid=true；输入非法 JSON {bad 报错；重置恢复默认 0.7；模拟发送展示 HTTP 200 且外部网络请求增量为 0",
+      "pass_condition": "API 模拟器修改 temperature=1.3 实时更新 cURL 与 JSON 预览；改为越界值 5 显示错误且 aria-invalid=true；输入非法 JSON {bad 报错；重置恢复默认 0.7；模拟发送展示 HTTP 200 且外部网络请求增量为 0",
+      "verification_method": "python verifier/verify.py 中 F-05 PASS",
+      "type": "boolean",
+      "severity": "blocker",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "F-06",
+      "category": "functional",
+      "criterion": "吊销密钥页修改 key_id=ngk_test_99、revoke_reason=security_incident 后预览含 DELETE 与 /v1/api-keys/ngk_test_99 及正确 query 编码",
+      "pass_condition": "吊销密钥页修改 key_id=ngk_test_99、revoke_reason=security_incident 后预览含 DELETE 与 /v1/api-keys/ngk_test_99 及正确 query 编码",
+      "verification_method": "python verifier/verify.py 中 F-06 PASS",
+      "type": "boolean",
+      "severity": "high",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "F-07",
+      "category": "functional",
+      "criterion": "更新日志页展示 5 个版本卡片与 2 个「含破坏性变更」徽标；点击「修复」筛选只显示 2 个版本卡片且条目类型均为修复；点「全部」恢复",
+      "pass_condition": "更新日志页展示 5 个版本卡片与 2 个「含破坏性变更」徽标；点击「修复」筛选只显示 2 个版本卡片且条目类型均为修复；点「全部」恢复",
+      "verification_method": "python verifier/verify.py 中 F-07 PASS",
+      "type": "boolean",
+      "severity": "blocker",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "F-08",
+      "category": "functional",
+      "criterion": "390x844 移动端左导航初始在屏幕外、☰ 按钮可见；点击 ☰ 抽屉滑入带遮罩；抽屉内点击文档或按 Esc 均关闭抽屉；文档页与 API 页根节点横向溢出 <= 1px",
+      "pass_condition": "390x844 移动端左导航初始在屏幕外、☰ 按钮可见；点击 ☰ 抽屉滑入带遮罩；抽屉内点击文档或按 Esc 均关闭抽屉；文档页与 API 页根节点横向溢出 <= 1px",
+      "verification_method": "python verifier/verify.py 中 F-08 PASS",
+      "type": "boolean",
+      "severity": "blocker",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "SEC-01",
+      "category": "functional",
+      "criterion": "完整浏览器交互流程中非本站 origin（且非 data:）的外部网络请求数为 0，且未捕获 pageerror 数为 0",
+      "pass_condition": "完整浏览器交互流程中非本站 origin（且非 data:）的外部网络请求数为 0，且未捕获 pageerror 数为 0",
+      "verification_method": "python verifier/verify.py 中 SEC-01 PASS",
+      "type": "boolean",
+      "severity": "blocker",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "SEC-02",
+      "category": "functional",
+      "criterion": "搜索 XSS 字符串与正则元字符时 window.__xss 未定义、结果区不生成 <img> 节点且 pageerror 数为 0",
+      "pass_condition": "搜索 XSS 字符串与正则元字符时 window.__xss 未定义、结果区不生成 <img> 节点且 pageerror 数为 0",
+      "verification_method": "python verifier/verify.py 中 SEC-02 PASS",
+      "type": "boolean",
+      "severity": "high",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "S-01",
+      "category": "quantitative",
+      "criterion": "目标目录存在非空 index.html、styles.css、app.js、data/bundle.js 四个核心文件",
+      "pass_condition": "目标目录存在非空 index.html、styles.css、app.js、data/bundle.js 四个核心文件",
+      "verification_method": "python verifier/verify.py 中 S-01 PASS",
+      "type": "boolean",
+      "severity": "blocker",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "S-02",
+      "category": "quantitative",
+      "criterion": "HTML 无外部 script/link/img 标签，CSS 无外部 @import/url(http)，JS 无外部 http(s) fetch 调用",
+      "pass_condition": "HTML 无外部 script/link/img 标签，CSS 无外部 @import/url(http)，JS 无外部 http(s) fetch 调用",
+      "verification_method": "python verifier/verify.py 中 S-02 PASS",
+      "type": "boolean",
+      "severity": "blocker",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "S-03",
+      "category": "quantitative",
+      "criterion": "bundle.js 内 v2.4 恰为 21 篇文档、v2.3 恰为 19 篇；api-policies 与 api-realtime 仅存在于 v2.4",
+      "pass_condition": "bundle.js 内 v2.4 恰为 21 篇文档、v2.3 恰为 19 篇；api-policies 与 api-realtime 仅存在于 v2.4",
+      "verification_method": "python verifier/verify.py 中 S-03 PASS 及 verify_data.py D-01 PASS",
+      "type": "boolean",
+      "severity": "blocker",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "S-04",
+      "category": "quantitative",
+      "criterion": "reference/assets/ 下 logo.svg、favicon.svg、diagrams/architecture.svg 三个本地图形文件均存在",
+      "pass_condition": "reference/assets/ 下 logo.svg、favicon.svg、diagrams/architecture.svg 三个本地图形文件均存在",
+      "verification_method": "python verifier/verify.py 中 S-04 PASS",
+      "type": "boolean",
+      "severity": "medium",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "Q-01",
+      "category": "quantitative",
+      "criterion": "v2.4 恰有 7 个 API endpoint 页、v2.3 恰有 5 个；全部 endpoint 参数 100% 具备 name/in/type/required/description 且字段类型合法",
+      "pass_condition": "v2.4 恰有 7 个 API endpoint 页、v2.3 恰有 5 个；全部 endpoint 参数 100% 具备 name/in/type/required/description 且字段类型合法",
+      "verification_method": "python verifier/verify_data.py 中 Q-01 PASS",
+      "type": "boolean",
+      "severity": "high",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "Q-02",
+      "category": "quantitative",
+      "criterion": "v2.4 的 13 篇常规非接口知识文章每篇 blocks 数量 >= 2，且全部 21 篇文档 summary 非空",
+      "pass_condition": "v2.4 的 13 篇常规非接口知识文章每篇 blocks 数量 >= 2，且全部 21 篇文档 summary 非空",
+      "verification_method": "python verifier/verify_data.py 中 Q-02 PASS",
+      "type": "boolean",
+      "severity": "high",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "Q-03",
+      "category": "quantitative",
+      "criterion": "changelog.json 含 2.4.0/2.3.2/2.3.0/2.2.0/2.1.0 共 5 个版本、breaking=true 恰为 2 个，条目类型均属于新增/变更/修复/废弃",
+      "pass_condition": "changelog.json 含 2.4.0/2.3.2/2.3.0/2.2.0/2.1.0 共 5 个版本、breaking=true 恰为 2 个，条目类型均属于新增/变更/修复/废弃",
+      "verification_method": "python verifier/verify_data.py 中 Q-03 PASS",
+      "type": "boolean",
+      "severity": "high",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "M-01",
+      "category": "quantitative",
+      "criterion": "7 个输入 SVG 文件（4 张参考稿 + logo + favicon + 架构图）全部为合法可解析 XML，且 design-tokens.json 非空",
+      "pass_condition": "7 个输入 SVG 文件（4 张参考稿 + logo + favicon + 架构图）全部为合法可解析 XML，且 design-tokens.json 非空",
+      "verification_method": "python verifier/verify_data.py 中 M-01 PASS",
+      "type": "boolean",
+      "severity": "medium",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    },
+    {
+      "id": "MUT-01",
+      "category": "quantitative",
+      "criterion": "空目录负例与 M1~M5 五个真实缺陷变异（删模拟器监听、伪造版本差异、CSS隐藏侧栏、注入外链CDN、版本切换空操作）全部被 verify.py 判为非零退出",
+      "pass_condition": "空目录负例与 M1~M5 五个真实缺陷变异（删模拟器监听、伪造版本差异、CSS隐藏侧栏、注入外链CDN、版本切换空操作）全部被 verify.py 判为非零退出",
+      "verification_method": "python verifier/run_mutations.py 退出码为 0 且所有变异 caught=true",
+      "type": "boolean",
+      "severity": "high",
+      "pass_values": [
+        "是",
+        true
+      ],
+      "fail_values": [
+        "否",
+        false
+      ]
+    }
+  ]
+}

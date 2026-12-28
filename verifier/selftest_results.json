@@ -1,0 +1,62 @@
+{
+  "negative_empty_directory": {
+    "exit_code": 1,
+    "passed": 0,
+    "failed": 5,
+    "failed_ids": [
+      "S-01",
+      "S-02",
+      "S-03",
+      "S-04",
+      "BROWSER-SKIPPED-INVALID-TARGET"
+    ],
+    "caught": true
+  },
+  "M1_simulator_no_input_listener": {
+    "exit_code": 1,
+    "passed": 18,
+    "failed": 1,
+    "failed_ids": [
+      "F-05"
+    ],
+    "caught": true
+  },
+  "M2_fake_version_diff": {
+    "exit_code": 1,
+    "passed": 17,
+    "failed": 2,
+    "failed_ids": [
+      "S-03",
+      "F-04"
+    ],
+    "caught": true
+  },
+  "M3_sidebar_hidden_css": {
+    "exit_code": 1,
+    "passed": 4,
+    "failed": 1,
+    "failed_ids": [
+      "BROWSER-EXCEPTION"
+    ],
+    "caught": true
+  },
+  "M4_external_cdn_dependency": {
+    "exit_code": 1,
+    "passed": 3,
+    "failed": 1,
+    "failed_ids": [
+      "S-02"
+    ],
+    "caught": true
+  },
+  "M5_version_select_noop": {
+    "exit_code": 1,
+    "passed": 17,
+    "failed": 2,
+    "failed_ids": [
+      "F-04",
+      "F-05"
+    ],
+    "caught": true
+  }
+}

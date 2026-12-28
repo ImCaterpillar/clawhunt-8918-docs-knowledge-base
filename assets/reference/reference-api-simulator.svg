@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1040" viewBox="0 0 1440 1040" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif">
+<rect width="1440" height="1040" fill="#F8FAFC"/>
+<rect width="1440" height="64" fill="#FFFFFF"/><line x1="0" y1="64" x2="1440" y2="64" stroke="#E2E8F0"/>
+<rect x="20" y="14" width="36" height="36" rx="10" fill="#4F46E5"/>
+<path d="M30 41V23h4.2l8.2 10.1V23H47v18h-4.2l-8.3-10.2V41H30z" fill="#FFFFFF"/>
+<text x="68" y="38" font-size="17" font-weight="700" fill="#0F172A">NexusGate <tspan font-weight="400" fill="#64748B" font-size="14">/ 开发者文档</tspan></text>
+<rect x="440" y="14" width="460" height="36" rx="8" fill="#F8FAFC" stroke="#4F46E5" stroke-width="1.5"/>
+<rect x="454" y="21" width="110" height="22" rx="4" fill="#E0E7FF"/>
+<text x="509" y="36" font-size="12" font-weight="700" fill="#4338CA" text-anchor="middle">cache_ttl</text>
+<text x="572" y="36" font-size="12" fill="#64748B">3 篇文档匹配</text>
+<rect x="920" y="14" width="116" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+<circle cx="936" cy="32" r="4" fill="#10B981"/><text x="948" y="37" font-size="13" font-weight="600" fill="#0F172A">v2.4</text><text x="1018" y="36" font-size="11" fill="#64748B">▾</text>
+<text x="1076" y="38" font-size="13" font-weight="500" fill="#475569">更新日志</text>
+<rect x="1176" y="14" width="36" height="36" rx="8" fill="#F1F5F9"/><text x="1194" y="38" font-size="16" fill="#334155" text-anchor="middle">◐</text>
+<rect x="1232" y="14" width="184" height="36" rx="8" fill="#4F46E5"/><text x="1324" y="37" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">打开 API 模拟器</text>
+
+<rect x="0" y="64" width="280" height="976" fill="#FFFFFF"/><line x1="280" y1="64" x2="280" y2="1040" stroke="#E2E8F0"/>
+<rect x="16" y="80" width="248" height="32" rx="8" fill="#F1F5F9"/><text x="28" y="101" font-size="12" font-weight="600" fill="#475569">搜索过滤：cache_ttl（3 项）</text>
+<rect x="12" y="134" width="256" height="76" rx="8" fill="#FFFFFF"/>
+<text x="24" y="158" font-size="13" font-weight="600" fill="#0F172A">语义缓存与边缘缓存</text>
+<text x="24" y="182" font-size="11.5" fill="#64748B">…开启 </text>
+<rect x="68" y="169" width="62" height="18" fill="#FEF08A"/>
+<text x="68" y="182" font-size="11.5" font-weight="700" fill="#854D0E"> 参数控制缓存…</text>
+<text x="24" y="196" font-size="11" fill="#94A3B8">v2.4 · 核心概念</text>
+<rect x="12" y="220" width="256" height="76" rx="8" fill="#EEF2FF"/>
+<text x="24" y="244" font-size="13" font-weight="600" fill="#0F172A">创建对话补全</text>
+<text x="24" y="268" font-size="11.5" fill="#64748B">…参数 </text>
+<rect x="68" y="255" width="62" height="18" fill="#FEF08A"/>
+<text x="68" y="268" font-size="11.5" font-weight="700" fill="#854D0E"> 默认 0（关闭）…</text>
+<text x="24" y="282" font-size="11" fill="#94A3B8">v2.4 · API 参考</text>
+<rect x="12" y="306" width="256" height="76" rx="8" fill="#FFFFFF"/>
+<text x="24" y="330" font-size="13" font-weight="600" fill="#0F172A">5 分钟快速上手</text>
+<text x="24" y="354" font-size="11.5" fill="#64748B">…参数 </text>
+<rect x="68" y="341" width="62" height="18" fill="#FEF08A"/>
+<text x="68" y="354" font-size="11.5" font-weight="700" fill="#854D0E"> 设为 3600 查看响应头…</text>
+<text x="24" y="368" font-size="11" fill="#94A3B8">v2.4 · 开始使用</text>
+<rect x="24" y="412" width="232" height="60" rx="8" fill="#FFFBEB" stroke="#FDE68A"/>
+<text x="36" y="436" font-size="11.5" font-weight="600" fill="#92400E">清空搜索 (Esc)</text>
+<text x="36" y="456" font-size="11" fill="#B45309">恢复完整树状目录</text>
+<text x="316" y="104" font-size="12" fill="#64748B">API 参考  /  Chat</text>
+<text x="316" y="150" font-size="32" font-weight="700" fill="#0F172A">创建对话补全</text>
+<rect x="316" y="168" width="68" height="28" rx="6" fill="#EEF2FF"/><text x="350" y="187" font-size="13" font-weight="700" fill="#4F46E5" text-anchor="middle" font-family="Consolas, Courier New, monospace">POST</text>
+<text x="396" y="188" font-size="15" font-weight="600" fill="#1E293B" font-family="Consolas, Courier New, monospace">/v1/chat/completions</text>
+<rect x="632" y="168" width="86" height="28" rx="6" fill="#F1F5F9"/><text x="675" y="187" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">复制 URL</text>
+<text x="316" y="228" font-size="14.5" fill="#475569">向指定模型发送一组对话消息并获取补全结果。兼容 OpenAI 规范并扩展 cache_ttl 参数。</text>
+<text x="316" y="276" font-size="20" font-weight="700" fill="#0F172A">请求参数</text>
+<rect x="316" y="292" width="856" height="38" rx="6" fill="#F1F5F9"/>
+<text x="330" y="316" font-size="12" font-weight="700" fill="#334155">参数名</text>
+<text x="520" y="316" font-size="12" font-weight="700" fill="#334155">位置 / 类型</text>
+<text x="616" y="316" font-size="12" font-weight="700" fill="#334155">必填</text>
+<text x="720" y="316" font-size="12" font-weight="700" fill="#334155">说明与默认值</text>
+<line x1="316" y1="374" x2="1172" y2="374" stroke="#E2E8F0"/>
+<text x="330" y="358" font-size="13" font-weight="600" fill="#0F172A" font-family="Consolas, Courier New, monospace">model</text>
+<text x="520" y="357" font-size="11.5" fill="#64748B" font-family="Consolas, Courier New, monospace">body · string</text>
+<rect x="616" y="341" width="48" height="22" rx="11" fill="#FEF2F2"/>
+<text x="640" y="356" font-size="11" font-weight="600" fill="#DC2626" text-anchor="middle">必填</text>
+<text x="720" y="357" font-size="12.5" fill="#334155">模型标识符 · 默认 nexus-pro-2.5</text>
+<line x1="316" y1="418" x2="1172" y2="418" stroke="#E2E8F0"/>
+<text x="330" y="402" font-size="13" font-weight="600" fill="#0F172A" font-family="Consolas, Courier New, monospace">messages</text>
+<text x="520" y="401" font-size="11.5" fill="#64748B" font-family="Consolas, Courier New, monospace">body · json</text>
+<rect x="616" y="385" width="48" height="22" rx="11" fill="#FEF2F2"/>
+<text x="640" y="400" font-size="11" font-weight="600" fill="#DC2626" text-anchor="middle">必填</text>
+<text x="720" y="401" font-size="12.5" fill="#334155">对话消息数组，含 role 与 content</text>
+<line x1="316" y1="462" x2="1172" y2="462" stroke="#E2E8F0"/>
+<text x="330" y="446" font-size="13" font-weight="600" fill="#0F172A" font-family="Consolas, Courier New, monospace">temperature</text>
+<text x="520" y="445" font-size="11.5" fill="#64748B" font-family="Consolas, Courier New, monospace">body · number</text>
+<rect x="616" y="429" width="48" height="22" rx="11" fill="#F1F5F9"/>
+<text x="640" y="444" font-size="11" font-weight="600" fill="#64748B" text-anchor="middle">可选</text>
+<text x="720" y="445" font-size="12.5" fill="#334155">采样温度 0~2 · 默认 0.7</text>
+<line x1="316" y1="506" x2="1172" y2="506" stroke="#E2E8F0"/>
+<text x="330" y="490" font-size="13" font-weight="600" fill="#0F172A" font-family="Consolas, Courier New, monospace">max_output_tokens</text>
+<text x="520" y="489" font-size="11.5" fill="#64748B" font-family="Consolas, Courier New, monospace">body · integer</text>
+<rect x="616" y="473" width="48" height="22" rx="11" fill="#F1F5F9"/>
+<text x="640" y="488" font-size="11" font-weight="600" fill="#64748B" text-anchor="middle">可选</text>
+<text x="720" y="489" font-size="12.5" fill="#334155">最大生成 Token 数（1~32768）· 默认 1024</text>
+<line x1="316" y1="550" x2="1172" y2="550" stroke="#E2E8F0"/>
+<text x="330" y="534" font-size="13" font-weight="600" fill="#0F172A" font-family="Consolas, Courier New, monospace">stream</text>
+<text x="520" y="533" font-size="11.5" fill="#64748B" font-family="Consolas, Courier New, monospace">body · boolean</text>
+<rect x="616" y="517" width="48" height="22" rx="11" fill="#F1F5F9"/>
+<text x="640" y="532" font-size="11" font-weight="600" fill="#64748B" text-anchor="middle">可选</text>
+<text x="720" y="533" font-size="12.5" fill="#334155">是否使用 SSE 流式返回 · 默认 false</text>
+<rect x="316" y="550" width="856" height="44" fill="#FEFCE8"/>
+<line x1="316" y1="594" x2="1172" y2="594" stroke="#E2E8F0"/>
+<text x="330" y="578" font-size="13" font-weight="600" fill="#0F172A" font-family="Consolas, Courier New, monospace">cache_ttl</text>
+<text x="520" y="577" font-size="11.5" fill="#64748B" font-family="Consolas, Courier New, monospace">body · integer</text>
+<rect x="616" y="561" width="48" height="22" rx="11" fill="#F1F5F9"/>
+<text x="640" y="576" font-size="11" font-weight="600" fill="#64748B" text-anchor="middle">可选</text>
+<text x="720" y="577" font-size="12.5" fill="#334155">语义缓存 TTL（0~86400 秒）· 默认 0</text>
+<rect x="316" y="622" width="856" height="386" rx="12" fill="#FFFFFF" stroke="#C7D2FE" filter="url(#shadow)"/>
+<rect x="316" y="622" width="856" height="48" rx="12" fill="#EEF2FF"/>
+<rect x="316" y="652" width="856" height="18" fill="#EEF2FF"/>
+<circle cx="342" cy="646" r="6" fill="#4F46E5"/>
+<text x="356" y="651" font-size="14" font-weight="700" fill="#3730A3">交互式请求模拟器</text>
+<text x="1146" y="651" font-size="11.5" fill="#4338CA" text-anchor="end">本地模拟 · 不发送外部请求</text>
+<rect x="334" y="686" width="376" height="38" rx="6" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="346" y="710" font-size="12" font-weight="600" fill="#0F172A">Base URL</text><text x="698" y="710" font-size="11" fill="#64748B" text-anchor="end" font-family="Consolas, Courier New, monospace">api.nexusgate…</text>
+<text x="334" y="750" font-size="12" font-weight="600" fill="#334155">model <tspan fill="#DC2626">*</tspan></text>
+<rect x="334" y="758" width="376" height="34" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/><text x="346" y="780" font-size="12.5" fill="#0F172A">nexus-pro-2.5  ▾</text>
+<text x="334" y="822" font-size="12" font-weight="600" fill="#334155">temperature: <tspan fill="#4F46E5">0.7</tspan>  (0 ~ 2)</text>
+<rect x="340" y="836" width="364" height="5" rx="2.5" fill="#E2E8F0"/><rect x="340" y="836" width="128" height="5" rx="2.5" fill="#4F46E5"/><circle cx="468" cy="838" r="8" fill="#4F46E5" stroke="#FFFFFF" stroke-width="2"/>
+<text x="334" y="874" font-size="12" font-weight="600" fill="#334155">cache_ttl</text>
+<rect x="334" y="882" width="180" height="34" rx="6" fill="#FFFFFF" stroke="#4F46E5"/><text x="346" y="904" font-size="12.5" fill="#0F172A">3600</text>
+<rect x="334" y="932" width="176" height="38" rx="7" fill="#4F46E5"/><text x="422" y="956" font-size="12.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">▶ 模拟发送请求</text>
+<rect x="520" y="932" width="190" height="38" rx="7" fill="#F1F5F9"/><text x="615" y="956" font-size="12.5" font-weight="600" fill="#475569" text-anchor="middle">重置默认参数</text>
+<rect x="728" y="686" width="426" height="306" rx="8" fill="#0F172A"/>
+<rect x="740" y="696" width="86" height="28" rx="6" fill="#334155"/>
+<text x="783" y="715" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">cURL</text>
+<text x="879" y="715" font-size="11.5" font-weight="400" fill="#94A3B8" text-anchor="middle">JSON Body</text>
+<text x="975" y="715" font-size="11.5" font-weight="400" fill="#94A3B8" text-anchor="middle">Python</text>
+<text x="1071" y="715" font-size="11.5" font-weight="400" fill="#94A3B8" text-anchor="middle">响应</text>
+<text x="1132" y="715" font-size="14" fill="#94A3B8" text-anchor="end">⧉</text>
+<text x="744" y="754" font-size="11.8" fill="#A5B4FC" font-family="Consolas, Courier New, monospace">curl -X POST \</text>
+<text x="744" y="776" font-size="11.8" fill="#A5B4FC" font-family="Consolas, Courier New, monospace">  https://api.nexusgate.example.com/v1/chat/completions \</text>
+<text x="744" y="798" font-size="11.8" fill="#A5B4FC" font-family="Consolas, Courier New, monospace">  -H &#x27;Authorization: Bearer ng_test_4f8c…&#x27; \</text>
+<text x="744" y="820" font-size="11.8" fill="#A5B4FC" font-family="Consolas, Courier New, monospace">  -H &#x27;Content-Type: application/json&#x27; \</text>
+<text x="744" y="842" font-size="11.8" fill="#A5B4FC" font-family="Consolas, Courier New, monospace">  -d &#x27;{</text>
+<text x="744" y="864" font-size="11.8" fill="#A5B4FC" font-family="Consolas, Courier New, monospace">    &quot;model&quot;: &quot;nexus-pro-2.5&quot;,</text>
+<text x="744" y="886" font-size="11.8" fill="#A5B4FC" font-family="Consolas, Courier New, monospace">    &quot;temperature&quot;: 0.7,</text>
+<text x="744" y="908" font-size="11.8" fill="#A5B4FC" font-family="Consolas, Courier New, monospace">    &quot;max_output_tokens&quot;: 1024,</text>
+<text x="744" y="930" font-size="11.8" fill="#A5B4FC" font-family="Consolas, Courier New, monospace">    &quot;cache_ttl&quot;: 3600</text>
+<text x="744" y="952" font-size="11.8" fill="#A5B4FC" font-family="Consolas, Courier New, monospace">  }&#x27;</text>
+</svg>

@@ -1,0 +1,85 @@
+=== Order #8918 Clean Environment Verification ===
+Time: 2026-12-29T03:03:45.8825803+08:00
+Python: Python 3.12.3
+Node: v24.16.0
+
+$ python build.py --out reference
+[build] OK -> D:\clawhunt-work\deliveries_v4\order_8918\pkg\reference
+[build] bundle size = 56556 bytes
+[exit_code=0]
+
+$ python verifier/verify_data.py
+[PASS] D-01 v2.4 pages=21, v2.3 pages=19
+[PASS] Q-01 v2.4 endpoints=7, v2.3 endpoints=5, total_params=43, bad_params=[]
+[PASS] Q-02 non_ep_articles=13, min_blocks=2, max_blocks=10, all_summaries_nonempty=True
+[PASS] Q-03 releases=['2.4.0', '2.3.2', '2.3.0', '2.2.0', '2.1.0'], breaking=2, item_types=['修复', '变更', '废弃', '新增']
+[PASS] M-01 valid_svgs=7/7, bad=[], token_keys=['dark', 'description', 'layout', 'light', 'methodColors', 'project', 'typography']
+[PASS] R-01 reference_sizes_bytes={'index.html': 4288, 'styles.css': 24119, 'app.js': 50512, 'data/bundle.js': 56557}
+
+SUMMARY: 6/6 passed
+[exit_code=0]
+
+$ python verifier/verify.py --evidence-dir evidence/screenshots
+[PASS] S-01 (static) target=D:\clawhunt-work\deliveries_v4\order_8918\pkg\reference, missing=[]
+[PASS] S-02 (static) external_tags=0, css_import=0, external_fetch=0
+[PASS] S-03 (static) bundle_valid=True, real_version_diff=True
+[PASS] S-04 (static) logo/favicon/architecture.svg bundled locally
+[PASS] V-01 (visual) measured={'topH': 64, 'sbW': 280, 'tocW': 240}
+[PASS] V-02 (visual) active='5 分钟快速上手', badges_sample=['POST', 'POST', 'POST', 'GET', 'DELETE']
+[PASS] F-01 (functional) group_collapse=True, hash=/doc/rate-limiting
+[PASS] F-02 (functional) tabs=3, btn_after_copy='已复制', clipboard_match=True
+[PASS] V-03 (visual) syntax_token_spans=13
+[PASS] F-03 (functional) case_insensitive_results=2, snippet_marks=2, body_marks=2, restored_after_clear=True
+[PASS] SEC-02 (functional) page_errors=0
+[PASS] F-04 (functional) v24_has_output_tokens=True, v23_has_max_tokens=True, persistence=2.3, fallback=True
+[PASS] F-05 (functional) curl_updated=True, range_err=True, reset_ok=True, json_err=True, mock_200=True, ext_requests=0
+[PASS] F-06 (functional) path_query_ok=True
+[PASS] F-07 (functional) releases=5, breaking=2, fix_filter_releases=2, items_types=['修复', '修复', '修复']
+[PASS] V-04 (visual) bg_light=rgb(248, 250, 252), bg_dark=rgb(11, 17, 32), persisted=dark
+[PASS] F-08 (functional) menu_visible=True, drawer_open=True, close_on_nav=True, esc_close=True, overflow_ok=True
+[PASS] V-05 (visual) toc_hidden_below_1280=True
+[PASS] SEC-01 (functional) external_requests=0, page_errors=[]
+
+================ SUMMARY ================
+{
+  "passed": 19,
+  "total": 19,
+  "failed": 0,
+  "pass_rate": 1.0,
+  "by_category": {
+    "static": [
+      4,
+      4
+    ],
+    "visual": [
+      5,
+      5
+    ],
+    "functional": [
+      10,
+      10
+    ]
+  }
+}
+[exit_code=0]
+
+$ python verifier/capture_screenshots.py
+[PASS] desktop-light-quickstart.png captured
+[PASS] search-cache-ttl-highlight.png captured (marks=2)
+[PASS] dark-mode-api.png captured after theme toggle
+[PASS] mobile-drawer.png captured (overflow=0px)
+[PASS] Zero uncaught pageerror across all screenshot interactions
+SUMMARY: 5/5 screenshot & interaction checks passed
+[exit_code=0]
+
+$ python verifier/run_mutations.py
+=== Negative & Mutation Test Summary ===
+negative_empty_directory         -> exit=1, failed=5/5, failed_ids=['S-01', 'S-02', 'S-03', 'S-04', 'BROWSER-SKIPPED-INVALID-TARGET'] [CAUGHT (non-zero exit)]
+M1_simulator_no_input_listener   -> exit=1, failed=1/19, failed_ids=['F-05'] [CAUGHT (non-zero exit)]
+M2_fake_version_diff             -> exit=1, failed=2/19, failed_ids=['S-03', 'F-04'] [CAUGHT (non-zero exit)]
+M3_sidebar_hidden_css            -> exit=1, failed=1/5, failed_ids=['BROWSER-EXCEPTION'] [CAUGHT (non-zero exit)]
+M4_external_cdn_dependency       -> exit=1, failed=1/4, failed_ids=['S-02'] [CAUGHT (non-zero exit)]
+M5_version_select_noop           -> exit=1, failed=2/19, failed_ids=['F-04', 'F-05'] [CAUGHT (non-zero exit)]
+[exit_code=0]
+
+OVERALL_RESULT: ALL PASSED

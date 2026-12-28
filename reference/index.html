@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>NexusGate 开发者文档中心</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳转到正文</a>
+  <header class="topbar" role="banner">
+    <div class="brand-group">
+      <button id="mobile-menu-btn" class="icon-btn menu-btn" type="button" aria-label="打开文档菜单导航" aria-controls="sidebar" aria-expanded="false">☰</button>
+      <a href="#/doc/quickstart" class="brand" aria-label="NexusGate 文档首页">
+        <img src="assets/logo.svg" alt="NexusGate Logo" width="36" height="36">
+        <span class="brand-text">
+          <strong>NexusGate</strong>
+          <small>开发者文档中心</small>
+        </span>
+      </a>
+    </div>
+
+    <div class="search-box" role="search">
+      <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="search-input" data-testid="search-input" type="search" autocomplete="off" spellcheck="false"
+             placeholder="搜索文档、API 参数、错误码…" aria-label="全文搜索文档" aria-controls="search-panel">
+      <kbd class="kbd-hint" aria-hidden="true">Ctrl K</kbd>
+      <button id="search-clear-top" class="search-clear-x" type="button" aria-label="清空搜索" hidden>×</button>
+    </div>
+
+    <nav class="top-actions" aria-label="全局操作">
+      <label class="version-wrap" aria-label="文档版本选择">
+        <span class="status-dot" aria-hidden="true"></span>
+        <select id="version-select" data-testid="version-select" aria-label="切换 API 版本">
+          <option value="2.4">v2.4 · 最新</option>
+          <option value="2.3">v2.3 · LTS</option>
+        </select>
+      </label>
+      <a id="changelog-link" class="top-link" href="#/changelog" data-testid="changelog-link">更新日志</a>
+      <button id="theme-toggle" data-testid="theme-toggle" class="icon-btn theme-btn" type="button" aria-label="切换深色模式" title="切换浅色 / 深色模式">
+        <span id="theme-icon" aria-hidden="true">◐</span>
+      </button>
+      <button id="open-simulator-btn" data-testid="open-simulator-btn" class="btn btn-primary top-sim-btn" type="button">打开 API 模拟器</button>
+    </nav>
+  </header>
+
+  <div class="layout-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+    <aside id="sidebar" class="sidebar" aria-label="文档导航树" data-testid="sidebar">
+      <div class="sidebar-mobile-head">
+        <strong>文档目录</strong>
+        <button id="mobile-close-btn" class="icon-btn" type="button" aria-label="关闭文档菜单">×</button>
+      </div>
+      <div class="sidebar-inner">
+        <div id="nav-tree" class="nav-tree" data-testid="nav-tree"></div>
+        <div id="search-panel" class="search-panel" data-testid="search-results" aria-live="polite" hidden>
+          <div class="search-panel-head">
+            <span id="search-summary">搜索结果</span>
+            <button id="search-clear" class="link-btn" type="button">清空搜索</button>
+          </div>
+          <ul id="search-result-list" class="search-result-list"></ul>
+        </div>
+      </div>
+      <div class="sidebar-footer">
+        <div class="env-pill"><span class="dot-green"></span> 纯本地静态文档 · 零外部请求</div>
+      </div>
+    </aside>
+
+    <main id="main-content" class="main-content" tabindex="-1">
+      <div id="version-notice" class="version-notice" role="status" hidden></div>
+      <div id="article-container" class="article-container"></div>
+    </main>
+
+    <aside id="toc-sidebar" class="toc-sidebar" aria-label="本页目录">
+      <div id="toc-container" class="toc-container"></div>
+    </aside>
+  </div>
+
+  <script src="data/bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
